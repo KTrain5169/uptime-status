@@ -16,7 +16,6 @@
     "timeMonth": 0,
     "timeYear": 182,
     "dailyMinutesDown": {
-      "2025-12-20": 7,
       "2026-04-09": 63
     }
   },
@@ -54,9 +53,7 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 184,
-    "dailyMinutesDown": {
-      "2025-12-20": 6
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "CatPack Crafter docs",
@@ -64,7 +61,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/catpacks.ktrain5369.dev.ico",
     "slug": "cat-pack-crafter-docs",
     "status": "up",
-    "uptime": "79.26%",
+    "uptime": "79.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
